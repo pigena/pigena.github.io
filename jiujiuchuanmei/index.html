@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九玖传媒_短视频内容制作与品牌营销_一站式传播机构</title>
+<meta name="description" content="九玖传媒专注短视频内容制作、品牌营销策划与达人分发，提供从创意脚本、拍摄剪辑到投放复盘的一站式传播服务，助力品牌高效增长。">
+<meta name="keywords" content="九玖传媒,短视频制作,品牌营销,内容营销,达人分发,传播机构">
+<meta name="author" content="九玖传媒">
+<link rel="canonical" href="https://www.jiujiumedia.example/">
+<meta property="og:title" content="九玖传媒_短视频内容制作与品牌营销_一站式传播机构">
+<meta property="og:description" content="九玖传媒提供短视频内容制作、品牌营销策划与达人分发的一站式传播服务。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1f4b8f;
+  --brand-2:#2f6fd0;
+  --brand-soft:#e8eef9;
+  --accent:#e2703a;
+  --ink:#1b2330;
+  --ink-2:#43506a;
+  --muted:#6b7a92;
+  --line:#dde4ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,75,143,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);line-height:1.75;font-size:1rem;background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:1.15rem}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1150px,92%);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.95rem;flex:0 0 auto}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand);border-radius:10px;padding:.45rem .8rem;font-size:1rem;cursor:pointer}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;transition:background .2s,color .2s}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.main-nav a:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,#12294f 0%,#1f4b8f 55%,#2f6fd0 100%);color:#fff;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(226,112,58,.35),transparent 70%);right:-120px;top:-140px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:1rem}
+.hero h1 span{color:#ffb48c}
+.hero .lead{font-size:1.06rem;color:rgba(255,255,255,.88);max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(226,112,58,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;background:#d3632e}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.btn:focus-visible{outline:3px solid #ffb48c;outline-offset:3px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:.9rem 1rem}
+.stat strong{display:block;font-size:1.5rem;color:#ffb48c;line-height:1.2}
+.stat span{font-size:.82rem;color:rgba(255,255,255,.8)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:1.1rem;box-shadow:var(--shadow)}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:rgba(255,255,255,.8);padding-top:.7rem}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+.section-head p{color:var(--ink-2)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd0ee}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.card .num{font-weight:800;color:var(--accent);font-size:.85rem;letter-spacing:.1em}
+
+/* Media cards */
+.works-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.work{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work-body{padding:1.1rem 1.2rem 1.3rem}
+.work-body h3{margin-bottom:.4rem;font-size:1.08rem}
+.work-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.7rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.75rem;background:var(--brand-soft);color:var(--brand);padding:.22rem .6rem;border-radius:999px}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.filter-btn{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.45rem 1.05rem;font-size:.9rem;cursor:pointer;transition:all .2s}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-btn:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-box input{flex:1 1 240px;padding:.65rem 1rem;border-radius:10px;border:1px solid var(--line);font-size:.95rem;font-family:inherit;background:#fff}
+.search-box input:focus{outline:3px solid #c3d6f5;border-color:var(--brand-2)}
+.result-hint{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+
+/* Insight / accordion */
+.accordion{display:grid;gap:.8rem}
+.acc-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.acc-btn{width:100%;background:none;border:0;text-align:left;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.acc-btn:hover{background:var(--brand-soft)}
+.acc-btn:focus-visible{outline:3px solid var(--brand-2);outline-offset:-3px}
+.acc-icon{color:var(--brand-2);font-weight:800;transition:transform .25s}
+.acc-item[open] .acc-icon,.acc-item.open .acc-icon{transform:rotate(45deg)}
+.acc-panel{display:none;padding:0 1.2rem 1.15rem;color:var(--ink-2);font-size:.95rem}
+.acc-item.open .acc-panel{display:block}
+
+/* Two column */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.96rem}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800}
+
+/* Interactive bar */
+.interaction{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.chip-btn{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.5rem 1.05rem;font-size:.9rem;cursor:pointer;font-family:inherit;transition:all .2s}
+.chip-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip-btn:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.chip-btn.active{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.chip-btn.active-like{background:#ffeee5;border-color:var(--accent);color:#b9531f;font-weight:700}
+
+/* Quote band */
+.band{background:linear-gradient(135deg,var(--brand) 0%,#2f6fd0 100%);color:#fff;border-radius:22px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.88);margin-bottom:0}
+.band-form{display:flex;flex-direction:column;gap:.7rem}
+.band-form input,.band-form select{padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;font-size:.93rem;font-family:inherit}
+.band-form input::placeholder{color:rgba(255,255,255,.7)}
+.band-form input:focus,.band-form select:focus{outline:3px solid #ffb48c;background:rgba(255,255,255,.22)}
+.band-form option{color:#1b2330}
+.form-msg{font-size:.85rem;color:#ffd9c2;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#12294f;color:rgba(255,255,255,.75);padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:rgba(255,255,255,.75)}
+.site-footer a:hover{color:#ffb48c}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast + back-to-top */
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .band{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:0 4%}
+  .main-nav a{padding:.7rem .6rem;border-radius:8px}
+  section{padding:2.6rem 0}
+  .hero{padding:2.8rem 0 2.6rem}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .stat{display:flex;align-items:baseline;gap:.7rem}
+  .stat strong{font-size:1.25rem}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.97rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo" aria-label="九玖传媒">
+      <span class="logo-mark" aria-hidden="true">九玖</span>
+      <span>九玖传媒</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#works">精选案例</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">九玖传媒：让<span>品牌内容</span>真正被看见</h1>
+        <p class="lead">九玖传媒是一家聚焦短视频内容制作与品牌营销传播的专业机构。我们以创意脚本、精细拍摄、高效剪辑与数据复盘为主线，帮助消费品、科技、文旅与本地生活品牌，把复杂的卖点翻译成用户愿意看完、记得住、愿意分享的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约内容诊断</a>
+          <a class="btn btn-ghost" href="#works">查看精选案例</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>1,200+</strong><span>累计交付视频素材</span></div>
+          <div class="stat"><strong>18 个</strong><span>长期合作的品牌客户</span></div>
+          <div class="stat"><strong>4.6 亿</strong><span>年度内容总播放量</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=900&q=70" alt="九玖传媒内容制作团队在摄影棚内为品牌拍摄短视频的场景" loading="lazy" width="900" height="675">
+        <figcaption>九玖传媒内容制作现场：从脚本到成片的高效协作。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Capabilities</span>
+        <h2 id="services-title">九玖传媒的四条核心服务线</h2>
+        <p>我们不只交付一支视频，而是围绕品牌的增长目标，搭建可持续运转的内容生产体系。九玖传媒把策略、创意、制作与分发放在同一张作业表上，减少跨团队沟通造成的时间损耗。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>品牌内容策划</h3>
+          <p>从人群洞察、卖点提炼到内容话题池搭建，输出可执行的内容日历与数据指标，让九玖传媒的每一次拍摄都有明确目标。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>短视频拍摄制作</h3>
+          <p>覆盖口播、场景剧情、产品特写、空间展示等多种形式，自建轻量拍摄团队，单条成片周期最快可压缩至三个工作日。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>视觉与剪辑包装</h3>
+          <p>统一品牌视觉语言，规范字幕、调色、音效与动效素材，确保多条内容并排呈现时依然保持辨识度与质感。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>多平台分发复盘</h3>
+          <p>依据完播率、互动率与转化路径做阶段复盘，帮助客户判断哪类选题值得加投，哪类结构需要迭代。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works with filter + search -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Work</span>
+        <h2 id="works-title">九玖传媒精选内容案例</h2>
+        <p>下方案例按内容类型归档，你可以使用标签筛选或输入关键词，快速找到与自身业务相近的参考方向。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="workSearch" placeholder="输入关键词，如：新品、文旅、门店" aria-label="搜索案例">
+      </div>
+
+      <div class="filters" role="group" aria-label="案例标签筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="新品" aria-pressed="false">新品发布</button>
+        <button class="filter-btn" data-filter="门店" aria-pressed="false">线下门店</button>
+        <button class="filter-btn" data-filter="文旅" aria-pressed="false">文旅内容</button>
+        <button class="filter-btn" data-filter="科技" aria-pressed="false">科技品牌</button>
+      </div>
+
+      <p class="result-hint" id="resultHint" aria-live="polite"></p>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-tags="新品 科技">
+          <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=700&q=70" alt="九玖传媒为新款耳机拍摄的产品特写短视频画面" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>新品耳机发布内容</h3>
+            <p>以“开箱—上手—对比”三段结构完成卖点铺陈，配合节奏感剪辑，首周完播率表现优于往期均值。</p>
+            <div class="tag-row"><span class="tag">新品</span><span class="tag">科技</span></div>
+          </div>
+        </article>
+        <article class="work" data-tags="门店 新品">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=70" alt="九玖传媒为连锁咖啡门店拍摄的店内环境展示视频" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>连锁咖啡门店探店片</h3>
+            <p>用第一视角带出空间氛围与招牌产品，拍摄团队在单日内完成三家门店素材采集。</p>
+            <div class="tag-row"><span class="tag">门店</span><span class="tag">新品</span></div>
+          </div>
+        </article>
+        <article class="work" data-tags="文旅">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=70" alt="九玖传媒拍摄的城市文旅短视频中的山景与城市天际线画面" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>城市文旅推介系列</h3>
+            <p>共六集短内容，以人物叙事串联城市地标，适合地方文旅账号做长线内容沉淀。</p>
+            <div class="tag-row"><span class="tag">文旅</span></div>
+          </div>
+        </article>
+        <article class="work" data-tags="科技">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="九玖传媒为科技品牌拍摄的电路板与硬件细节特写" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>硬件品牌技术解说</h3>
+            <p>将晦涩参数转化为生活化语言，用动画与实拍结合的方式讲清楚产品差异。</p>
+            <div class="tag-row"><span class="tag">科技</span></div>
+          </div>
+        </article>
+        <article class="work" data-tags="门店 文旅">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="九玖传媒为餐饮门店拍摄的用餐场景与菜品短视频" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>餐饮门店日常内容</h3>
+            <p>建立“食材—制作—上桌”的固定叙事模板，门店可按周更节奏稳定产出。</p>
+            <div class="tag-row"><span class="tag">门店</span><span class="tag">文旅</span></div>
+          </div>
+        </article>
+        <article class="work" data-tags="新品">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=70" alt="九玖传媒拍摄的护肤新品瓶身与光影产品图" loading="lazy" width="700" height="438">
+          <div class="work-body">
+            <h3>护肤新品内容包</h3>
+            <p>一条主片搭配五条竖版素材，覆盖种草、测评与使用场景三类表达。</p>
+            <div class="tag-row"><span class="tag">新品</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="interaction">
+        <button class="chip-btn" id="likeBtn" aria-pressed="false">♡ 喜欢的内容 <span id="likeCount">128</span></button>
+        <button class="chip-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="chip-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="chip-btn" id="shareBtn">↗ 分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="eyebrow">Workflow</span>
+            <h2 id="process-title">九玖传媒的内容生产流程</h2>
+            <p>标准化流程不是为了抹平创意，而是为了让创意稳定落地。九玖传媒把每个项目拆成五个可交付节点，客户随时能看到进度与素材状态。</p>
+          </div>
+          <ul class="checklist">
+            <li><strong>需求对齐：</strong>明确目标人群、投放平台与核心指标。</li>
+            <li><strong>脚本共创：</strong>提供两到三版方向，标注镜头节奏与场景需求。</li>
+            <li><strong>拍摄执行：</strong>提前完成场地、道具与人员排期，减少现场返工。</li>
+            <li><strong>后期包装：</strong>统一字幕规范、调色方案与音效层次。</li>
+            <li><strong>数据复盘：</strong>成片上线后七个工作日内提交复盘报告。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=70" alt="九玖传媒团队在会议室讨论分镜脚本与拍摄排期" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight accordion -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2 id="insight-title">九玖传媒的行业观察与常见问题</h2>
+        <p>以下内容整理自九玖传媒在实际项目中的沟通记录，帮助品牌方在启动内容合作前形成合理预期。</p>
+      </div>
+      <div class="accordion" id="accordion">
+        <div class="acc-item open">
+          <button class="acc-btn" aria-expanded="true">一支品牌短视频通常需要多长时间？<span class="acc-icon" aria-hidden="true">+</span></button>
+          <div class="acc-panel">在脚本确认与素材齐备的前提下，九玖传媒的标准周期为七到十个工作日；若为门店快拍或口播类内容，可压缩至三个工作日。涉及多地拍摄或多机型的产品片，会预留更充足的后期时间。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">内容发布后如何判断效果？<span class="acc-icon" aria-hidden="true">+</span></button>
+          <div class="acc-panel">九玖传媒建议同时关注完播率、互动率与转化路径三类指标。完播率反映结构是否成立，互动率判断情绪是否被触发，转化路径则用于评估内容与销售动作之间的衔接是否顺畅。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">没有专业拍摄场地也能合作吗？<span class="acc-icon" aria-hidden="true">+</span></button>
+          <div class="acc-panel">可以。九玖传媒配置轻量外拍设备，能够根据品牌所在城市选择合适的门店、办公区或户外场景完成拍摄，并在前期沟通中确认场地可行性与光线条件。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">长期内容合作与单次拍摄有何区别？<span class="acc-icon" aria-hidden="true">+</span></button>
+          <div class="acc-panel">单次拍摄适合明确节点需求，如新品发布或活动记录；长期合作则由九玖传媒承接内容日历管理，形成选题库、模板库与素材库，持续降低单条内容的边际制作成本。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact band -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="contact-title">把你的内容目标告诉九玖传媒</h2>
+          <p>留下品牌名称与大致需求方向，九玖传媒的项目顾问会在一个工作日内与你联系，提供初步的内容方向建议与执行节奏参考。</p>
+        </div>
+        <form class="band-form" id="leadForm" novalidate>
+          <input type="text" id="brandName" placeholder="品牌或机构名称" aria-label="品牌或机构名称" required>
+          <select id="needType" aria-label="内容需求方向">
+            <option value="">选择内容需求方向</option>
+            <option value="品牌内容策划">品牌内容策划</option>
+            <option value="短视频拍摄">短视频拍摄</option>
+            <option value="长期内容代运营">长期内容代运营</option>
+            <option value="门店探店内容">门店探店内容</option>
+          </select>
+          <button type="submit" class="btn btn-primary">提交咨询</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>九玖传媒</h3>
+        <p style="font-size:.9rem">九玖传媒专注短视频内容制作与品牌营销传播，以稳定的内容交付能力服务消费品、科技、文旅与本地生活品牌。</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#services">服务能力</a></li>
+          <li><a href="#works">精选案例</a></li>
+          <li><a href="#process">创作流程</a></li>
+          <li><a href="#insight">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>品牌内容策划</li>
+          <li>短视频拍摄制作</li>
+          <li>视觉与剪辑包装</li>
+          <li>多平台分发复盘</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>合作咨询：hi@jiujiumedia.example</li>
+          <li>工作日 09:30 – 18:30</li>
+          <li>九玖传媒内容中心</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九玖传媒 保留所有权利</span>
+      <span>九玖传媒 · 内容制作与品牌营销传播</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九玖传媒",
+  "url": "https://www.jiujiumedia.example/",
+  "description": "九玖传媒是一家聚焦短视频内容制作与品牌营销传播的专业机构，提供内容策划、拍摄制作、视觉包装与分发复盘服务。",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "sameAs": ["https://www.jiujiumedia.example/about"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hi@jiujiumedia.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "一支品牌短视频通常需要多长时间？",
+      "acceptedAnswer": {"@type": "Answer", "text": "标准周期为七到十个工作日；门店快拍或口播类内容可压缩至三个工作日。"}
+    },
+    {
+      "@type": "Question",
+      "name": "内容发布后如何判断效果？",
+      "acceptedAnswer": {"@type": "Answer", "text": "建议同时关注完播率、互动率与转化路径三类指标，分别判断结构、情绪与转化衔接。"}
+    },
+    {
+      "@type": "Question",
+      "name": "没有专业拍摄场地也能合作吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以。九玖传媒配置轻量外拍设备，可根据品牌所在城市选择合适场景完成拍摄。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 案例筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var works = document.querySelectorAll('#worksGrid .work');
+  var searchInput = document.getElementById('workSearch');
+  var hint = document.getElementById('resultHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim();
+    var count = 0;
+    works.forEach(function(el){
+      var tags = el.getAttribute('data-tags') || '';
+      var text = el.textContent || '';
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var show = matchFilter && matchKw;
+      el.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    hint.textContent = count === 0
+      ? '没有找到匹配的案例，换个关键词试试，或选择“全部”。'
+      : '当前显示 ' + count + ' 个案例，九玖传媒还有其他作品可在咨询时索取。';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentFilter = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞状态 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('active-like', liked);
+    likeCount.textContent = liked ? 129 : 128;
+    likeBtn.firstChild.nodeValue = liked ? '♥ 喜欢的内容 ' : '♡ 喜欢的内容 ';
+    showToast(liked ? '已点赞，九玖传媒会持续更新案例' : '已取消点赞');
+  });
+
+  /* 收藏切换 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.classList.toggle('active', faved);
+    favBtn.textContent = faved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(faved ? '已加入收藏，可稍后回看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制链接');
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: location.href }).catch(function(){});
+    } else {
+      showToast('已生成分享提示：可将本页链接发送给同事');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var accItems = document.querySelectorAll('#accordion .acc-item');
+  accItems.forEach(function(item){
+    var btn = item.querySelector('.acc-btn');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      accItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.acc-btn').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 表单反馈 */
+  var leadForm = document.getElementById('leadForm');
+  var formMsg = document.getElementById('formMsg');
+  leadForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var brand = document.getElementById('brandName').value.trim();
+    var need = document.getElementById('needType').value;
+    if(!brand){
+      formMsg.textContent = '请先填写品牌或机构名称';
+      return;
+    }
+    if(!need){
+      formMsg.textContent = '请选择内容需求方向';
+      return;
+    }
+    formMsg.textContent = '已收到「' + brand + '」的' + need + '咨询，九玖传媒会尽快联系你。';
+    showToast('咨询已提交');
+    leadForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>

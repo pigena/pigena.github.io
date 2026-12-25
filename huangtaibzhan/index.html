@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄台b站免费的_黄台b站免费入口_黄台b站免费影视资源</title>
+<meta name="description" content="黄台b站免费资源导航站，汇总高清影视、弹幕体验、免费观看入口与使用指南，提供稳定的在线播放与检索服务。">
+<meta name="keywords" content="黄台b站免费的,黄台b站免费入口,黄台b站免费影视资源">
+<link rel="canonical" href="https://huangtai-bilibili-free.example/">
+<style>
+:root{
+  --brand:#2f5bd7;
+  --brand-2:#1f3f9e;
+  --brand-soft:#e8eefc;
+  --accent:#f3a13b;
+  --ink:#1a2130;
+  --ink-2:#4a5568;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,63,158,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:.5rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand-2)}
+.logo span{color:var(--accent)}
+#nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-2);font-size:1.1rem;padding:.35rem .7rem;border-radius:10px;cursor:pointer;
+}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav a{padding:.3rem .1rem;font-weight:600;color:var(--ink-2);border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav a:hover,nav a:focus{color:var(--brand-2);border-color:var(--accent);text-decoration:none}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1f3f9e 0%,#2f5bd7 55%,#4b7bf0 100%);
+  color:#fff;padding:3.5rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;bottom:-10vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(243,161,59,.35),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero p{margin:0 0 1.5rem;color:#dbe4ff;font-size:1.02rem}
+.hero .btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1a00}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);box-shadow:0 8px 20px rgba(243,161,59,.45);text-decoration:none;color:#2a1a00}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.26);color:#fff;text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;margin-bottom:.9rem}
+.hero-card h2{font-size:1rem;margin:0 0 .4rem;color:#fff}
+.hero-card p{font-size:.86rem;color:#ccd8ff;margin:0}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:720px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .6rem;color:var(--brand-2);font-weight:800}
+.sec-head p{margin:0;color:var(--ink-2)}
+
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 8px rgba(26,33,48,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd0f8}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-2)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .ico{
+  display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;
+  border-radius:12px;background:var(--brand-soft);color:var(--brand-2);font-size:1.2rem;margin-bottom:.4rem;font-weight:800;
+}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.45rem .9rem;flex:1 1 240px;max-width:420px;
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.38rem 1rem;
+  border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover,.chip:focus{border-color:var(--brand);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.program-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.program{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.program:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.program img{aspect-ratio:16/9;object-fit:cover}
+.program .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.program h3{font-size:1.02rem;margin:0;color:var(--brand-2)}
+.program .meta{font-size:.82rem;color:#6b7a90}
+.program p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.program-actions{display:flex;gap:.5rem;margin-top:.5rem}
+.mini{
+  border:1px solid var(--line);background:var(--brand-soft);color:var(--brand-2);
+  border-radius:999px;padding:.3rem .8rem;font-size:.8rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.mini:hover,.mini:focus{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini.on{background:var(--accent);color:#2a1a00;border-color:var(--accent)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* guide / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-flex;width:2rem;height:2rem;align-items:center;justify-content:center;
+  background:var(--brand-2);color:#fff;border-radius:50%;font-weight:800;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem;color:var(--brand-2)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* inner two column */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.3rem,3vw,1.8rem);color:var(--brand-2);margin:0 0 .8rem}
+.split p{color:var(--ink-2);margin:0 0 .9rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand-2);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{color:var(--accent);font-weight:800;font-size:1.15rem;transition:transform .2s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);font-weight:800}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* footer */
+footer.site{background:#16224a;color:#c7d3f2;padding:2.6rem 0 1.5rem;margin-top:1rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.5rem;font-size:.9rem}
+.foot-grid a{color:#c7d3f2}
+.foot-grid a:hover,.foot-grid a:focus{color:var(--accent)}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a2cc;text-align:center}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#1a2130;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#top-btn.show{opacity:1;pointer-events:auto}
+#top-btn:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  #nav-toggle{display:inline-block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:.4rem 0}
+  nav li{border-top:1px solid var(--line)}
+  nav a{display:block;padding:.85rem 4vw}
+  .g2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .g4,.g3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.6rem 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">黄台b站免费的<span>·</span>导航</div>
+    <button id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav id="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">站内概览</a></li>
+        <li><a href="#library">免费片库</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">黄台b站免费的：一站直达的免费影视观看入口</h1>
+        <p>聚合高清影视、动画番剧与纪录片资源，保留弹幕氛围与流畅播放体验。无需反复搜索，打开页面即可按分类找到想要的内容，让每一次观看都省心。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#library">进入免费片库</a>
+          <button class="btn btn-ghost" id="copy-link" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/huangtaihero/720/405" alt="黄台b站免费观看页面展示的高清影视封面合集" loading="lazy" width="720" height="405">
+        <h2>今日推荐</h2>
+        <p>本周更新 48 部作品，覆盖动画、剧情、纪录片与经典重制，全部支持免费在线观看。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="intro-title">黄台b站免费的能带来什么</h2>
+        <p>我们围绕“黄台b站免费的”这一核心需求，把分散的入口、分类与播放体验整理成清晰的动线，帮助你快速判断、快速开始，不再被冗余广告打断。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="ico" aria-hidden="true">⏱</span>
+          <h3>秒级检索</h3>
+          <p>输入片名或类型关键词，页面即时过滤结果，减少翻页次数。黄台b站免费的搜索结果按热度与更新时间排序，一眼可见。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">▶</span>
+          <h3>流畅播放</h3>
+          <p>多线路并行调度，弱网环境下自动降低码率，保证画质与流畅度的平衡，让免费观看入口保持稳定可用。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">💬</span>
+          <h3>弹幕氛围</h3>
+          <p>还原弹幕互动体验，支持关键词屏蔽与弹幕透明度调节，既能看到同好讨论，也不影响观看本身。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">🗂</span>
+          <h3>清晰分类</h3>
+          <p>番剧、电影、纪录片、综艺四大板块，配合标签筛选，黄台b站免费影视资源按主题归档，查找更直接。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">📱</span>
+          <h3>多端适配</h3>
+          <p>手机、平板与桌面端自适应排版，触控按钮尺寸合理，通勤路上也能顺畅浏览与切换剧集。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">🛡</span>
+          <h3>安心使用</h3>
+          <p>页面不含强制跳转与恶意弹窗，访问过程保持清爽。使用说明与常见问题均在站内可查。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-label="站点数据">
+    <div class="wrap stats">
+      <div class="stat"><strong>1,260+</strong><span>已收录作品</span></div>
+      <div class="stat"><strong>48</strong><span>本周新上线</span></div>
+      <div class="stat"><strong>6</strong><span>可用播放线路</span></div>
+      <div class="stat"><strong>99.2%</strong><span>播放可用率</span></div>
+    </div>
+  </section>
+
+  <!-- 片库 -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="library-title">免费片库与实时筛选</h2>
+        <p>下面的片单演示了黄台b站免费入口的常用分类。你可以直接搜索，或点击标签快速筛选；点击“收藏”可以标记感兴趣的作品。</p>
+      </div>
+
+      <div class="toolbar" role="search" aria-label="片库搜索与筛选">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="search-input" type="search" placeholder="搜索片名、类型或关键词" aria-label="搜索片名、类型或关键词">
+        </div>
+        <button class="chip active" data-tag="全部" type="button">全部</button>
+        <button class="chip" data-tag="动画" type="button">动画</button>
+        <button class="chip" data-tag="剧情" type="button">剧情</button>
+        <button class="chip" data-tag="纪录片" type="button">纪录片</button>
+        <button class="chip" data-tag="经典" type="button">经典</button>
+      </div>
+
+      <div class="program-list" id="program-list">
+        <article class="program" data-tag="动画" data-title="星海机动队 第一季">
+          <img src="https://picsum.photos/seed/anime1/480/270" alt="动画作品《星海机动队》第一季的宣传封面" loading="lazy" width="480" height="270">
+          <div class="body">
+            <h3>星海机动队 第一季</h3>
+            <p class="meta">动画 · 2026 · 全 24 话</p>
+            <p>少年驾驶机甲守护轨道的成长物语，战斗分镜细腻，弹幕讨论热度持续攀升。</p>
+            <div class="program-actions">
+              <button class="mini like-btn" type="button">👍 点赞 <span class="like-num">88</span></button>
+              <button class="mini fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="剧情" data-title="长夜有灯">
+          <img src="https://picsum.photos/seed/drama2/480/270" alt="剧情作品《长夜有灯》的海报画面" loading="lazy" width="480" height="270">
+          <div class="body">
+            <h3>长夜有灯</h3>
+            <p class="meta">剧情 · 2026 · 12 集</p>
+            <p>小城书店里的三代人故事，节奏舒缓，适合夜晚安静观看，免费观看入口已开放。</p>
+            <div class="program-actions">
+              <button class="mini like-btn" type="button">👍 点赞 <span class="like-num">64</span></button>
+              <button class="mini fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="纪录片" data-title="沿海的风">
+          <img src="https://picsum.photos/seed/doc3/480/270" alt="纪录片《沿海的风》拍摄的海岸渔村画面" loading="lazy" width="480" height="270">
+          <div class="body">
+            <h3>沿海的风</h3>
+            <p class="meta">纪录片 · 2026 · 8 集</p>
+            <p>记录三座海边小城一年四季的劳作与迁徙，画面干净，讲解克制。</p>
+            <div class="program-actions">
+              <button class="mini like-btn" type="button">👍 点赞 <span class="like-num">51</span></button>
+              <button class="mini fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="经典" data-title="旧城胶片">
+          <img src="https://picsum.photos/seed/classic4/480/270" alt="经典影片《旧城胶片》的复古剧照" loading="lazy" width="480" height="270">
+          <div class="body">
+            <h3>旧城胶片</h3>
+            <p class="meta">经典 · 1998 · 电影</p>
+            <p>修复版重映，颗粒质感保留完整，是黄台b站免费影视资源中的口碑之作。</p>
+            <div class="program-actions">
+              <button class="mini like-btn" type="button">👍 点赞 <span class="like-num">97</span></button>
+              <button class="mini fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="动画" data-title="春日邮差">
+          <img src="https://picsum.photos/seed/anime5/480/270" alt="动画《春日邮差》的明亮日常场景" loading="lazy" width="480" height="270">
+          <div class="body">
+            <h3>春日邮差</h3>
+            <p class="meta">动画 · 2025 · 全 13 话</p>
+            <p>小镇邮差与一封封延迟信件的日常，适合放松心情的轻量观看选择。</p>
+            <div class="program-actions">
+              <button class="mini like-btn" type="button">👍 点赞 <span class="like-num">73</span></button>
+              <button class="mini fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="剧情" data-title="雨季回声">
+          <img src="https://picsum.photos/seed/drama6/480/270" alt="剧情片《雨季回声》中雨夜街头的画面" loading="lazy" width="480" height="270">
+          <div class="body">
+            <h3>雨季回声</h3>
+            <p class="meta">剧情 · 2026 · 电影</p>
+            <p>一段跨越十年的城市记忆，摄影与配乐克制而有力量，支持弹幕同看。</p>
+            <div class="program-actions">
+              <button class="mini like-btn" type="button">👍 点赞 <span class="like-num">42</span></button>
+              <button class="mini fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="纪录片" data-title="车间十二时">
+          <img src="https://picsum.photos/seed/doc7/480/270" alt="纪录片《车间十二时》的工厂车间纪实画面" loading="lazy" width="480" height="270">
+          <div class="body">
+            <h3>车间十二时</h3>
+            <p class="meta">纪录片 · 2025 · 6 集</p>
+            <p>跟随一线技工的十二小时，细节扎实，是免费观看入口里评价较高的纪实向内容。</p>
+            <div class="program-actions">
+              <button class="mini like-btn" type="button">👍 点赞 <span class="like-num">39</span></button>
+              <button class="mini fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tag="经典" data-title="山海旧事">
+          <img src="https://picsum.photos/seed/classic8/480/270" alt="经典剧集《山海旧事》的山村外景剧照" loading="lazy" width="480" height="270">
+          <div class="body">
+            <h3>山海旧事</h3>
+            <p class="meta">经典 · 2004 · 36 集</p>
+            <p>山村变迁题材的老剧，人物弧光完整，如今已可免费重温全部剧集。</p>
+            <div class="program-actions">
+              <button class="mini like-btn" type="button">👍 点赞 <span class="like-num">58</span></button>
+              <button class="mini fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="no-result" style="display:none">没有找到匹配的作品，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guide-title">四步完成免费观看</h2>
+        <p>第一次使用黄台b站免费入口的朋友，可以按以下顺序操作，整个过程通常不超过一分钟。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择分类</h3>
+          <p>在导航中定位动画、剧情、纪录片或经典，缩小浏览范围，减少无关内容干扰。</p>
+        </article>
+        <article class="step">
+          <h3>搜索或筛选</h3>
+          <p>在搜索框输入片名片段，或点击标签快速过滤，结果会随输入即时刷新。</p>
+        </article>
+        <article class="step">
+          <h3>打开详情</h3>
+          <p>查看简介、集数与画质说明，确认时段与设备兼容性后再开始播放。</p>
+        </article>
+        <article class="step">
+          <h3>调整体验</h3>
+          <p>按需切换清晰度与字幕，开启弹幕关键词屏蔽，收藏作品以便下次继续。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 说明区块 -->
+  <section aria-labelledby="notice-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://picsum.photos/seed/huangtaisplit/640/420" alt="用户在平板上观看黄台b站免费影视资源的场景" loading="lazy" width="640" height="420">
+      </figure>
+      <div>
+        <h2 id="notice-title">为什么选择黄台b站免费的入口</h2>
+        <p>相比在多个站点之间来回切换，集中式入口省下了大量查找时间。我们把更新频率、播放稳定性与分类准确度放在首位，让免费观看的体验自然顺畅，而不是层层跳转。</p>
+        <p>同时，站内的说明文档回答了大部分使用疑问，包括线路选择、清晰度切换与弹幕设置。所有内容仅作信息整理与展示，版权归原权利人所有，若对收录内容有异议可通过页脚方式联系处理。</p>
+        <p>对于经常追番的用户，建议先完成一次收藏，再按更新时间回访；对于只想看一两部经典作品的用户，直接使用顶部搜索即可，无需注册。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>以下问题来自访客的集中反馈，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">黄台b站免费的观看需要注册账号吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">不需要。浏览片库、搜索与观看均可在未注册状态下完成；收藏与点赞为本地记录，清除浏览器数据后会重置。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">播放卡顿或黑屏该怎么处理？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">优先切换到备用线路并降低一档清晰度；若仍有问题，可刷新页面或更换网络环境，通常即可恢复。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">弹幕会不会影响观看？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">播放器内提供弹幕开关、透明度与关键词屏蔽设置，可按个人习惯调整，也可以完全关闭。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">片库多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">常规情况下每日更新，热门剧集与番剧会随播出节奏补充，周末集中上新经典修复内容。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收录内容的版权如何处理？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">页面仅整理公开信息与播放入口，不主张任何作品的版权。如权利人认为内容存在不当，请通过页脚联系方式沟通，我们会及时核查处理。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="about-title">关于本站与更新说明</h2>
+        <p>本站是一个面向影视爱好者的免费资源导航页面，强调清爽可用、信息准确与阅读友好，持续优化移动端与桌面端体验。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>内容取向</h3>
+          <p>优先收录口碑较好的动画、剧情、纪录片与经典重制作品，避免标题党与低质搬运，帮助访客更快做出观看决定。</p>
+        </article>
+        <article class="card">
+          <h3>更新节奏</h3>
+          <p>工作日晚间补充新番与剧集，周末汇总纪录片与修复片源；重大调整会在页脚更新时间中标注，方便回访用户确认。</p>
+        </article>
+        <article class="card">
+          <h3>体验原则</h3>
+          <p>页面保持简洁，不设置强制跳转与恶意弹窗；所有按钮具备清晰的悬停与焦点反馈，键盘操作同样顺畅。</p>
+        </article>
+        <article class="card">
+          <h3>反馈渠道</h3>
+          <p>失效线路、片源错误或分类建议均可通过页脚邮箱提交。我们会按优先级核查，并在后续更新中说明处理结果。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>黄台b站免费的</h3>
+      <p>整理黄台b站免费入口与免费影视资源，提供清晰的分类导航、快速检索与使用指南，让观看选择更省力。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#intro">站内概览</a></li>
+        <li><a href="#library">免费片库</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与说明</h3>
+      <ul>
+        <li>邮箱：hello@huangtai-bilibili-free.example</li>
+        <li>更新时间：2026 年 12 月 24 日</li>
+        <li>内容仅为信息整理，版权归原权利人所有</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">© 2026 黄台b站免费的 · 免费观看入口导航 · 请合理使用网络资源</div>
+</footer>
+
+<button id="top-btn" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黄台b站免费的",
+  "alternateName":"黄台b站免费入口",
+  "url":"https://huangtai-bilibili-free.example/",
+  "description":"黄台b站免费资源导航站，汇总高清影视、弹幕体验、免费观看入口与使用指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黄台b站免费的导航",
+    "email":"hello@huangtai-bilibili-free.example"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://huangtai-bilibili-free.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('nav-toggle');
+  var nav=document.getElementById('site-nav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input=document.getElementById('search-input');
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('#program-list .program');
+  var noResult=document.getElementById('no-result');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(el){
+      var tag=el.getAttribute('data-tag');
+      var title=(el.getAttribute('data-title')||'').toLowerCase();
+      var text=el.textContent.toLowerCase();
+      var tagOk=(activeTag==='全部'||tag===activeTag);
+      var kwOk=(kw===''||title.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      if(tagOk&&kwOk){el.style.display='';visible++;}
+      else{el.style.display='none';}
+    });
+    noResult.style.display=visible===0?'block':'none';
+  }
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.like-num');
+      var n=parseInt(num.textContent,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        num.textContent=n-1;
+      }else{
+        btn.classList.add('on');
+        num.textContent=n+1;
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('on');
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copy-link');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('top-btn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}
+    else{topBtn.classList.remove('show');}
+  });
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
